@@ -1,6 +1,6 @@
 import '../style.css';
 
-export default function Pannel() {
+export default function Pannel({ children, onButtonClick, buttonText }) {
   return (
     <div
       style={{
@@ -20,9 +20,9 @@ export default function Pannel() {
         }}
       >
         <h6 style={{ marginBottom: '24px', color: '#71727A' }}>공대 벗 :</h6>
-        <h3>으아!!! 시험이 일주일 밖에 남지 않았는데 또 졸아버렸어</h3>
+        <h3>{children}</h3>
       </div>
-      <button>정수기로 가자!</button>
+      <button onClick={onButtonClick}>{buttonText}</button>
     </div>
   );
 }
