@@ -5,13 +5,13 @@ import { motion } from 'framer-motion';
 
 import '../style.css';
 
-export default function Loading() {
+export default function Loading({ nextPage = '/' }) {
   const navigate = useNavigate();
 
   useEffect(() => {
     // 2초 후에 /landing1 페이지로 자동 이동
     const timer = setTimeout(() => {
-      navigate('/landing1');
+      navigate(nextPage);
     }, 2000);
 
     // 컴포넌트 언마운트 시 타이머 정리

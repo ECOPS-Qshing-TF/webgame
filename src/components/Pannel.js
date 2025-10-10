@@ -20,7 +20,7 @@ export default function Pannel({ children, onButtonClick, buttonText }) {
         }}
       >
         <h6 style={{ marginBottom: '24px', color: '#71727A' }}>공대 벗 :</h6>
-        <h3>{children}</h3>
+        <h3 style={{ whiteSpace: 'pre-line' }}>{children}</h3>
       </div>
       <button onClick={onButtonClick}>{buttonText}</button>
     </div>
