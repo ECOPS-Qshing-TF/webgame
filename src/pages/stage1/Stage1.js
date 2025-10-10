@@ -3,9 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import '../../style.css';
 
 import ProgressBar from '../../components/ProgressBar';
-import BG from '../../assets/stage1_1.png';
+import BG from '../../assets/stage1.png';
 
-export default function Stage1_1() {
+export default function Stage1() {
   const navigate = useNavigate();
   return (
     <div
@@ -23,7 +23,7 @@ export default function Stage1_1() {
           justifyContent: 'space-between',
         }}
       >
-        <ProgressBar />
+        <ProgressBar currentStage={2} />
         <div
           style={{
             backgroundColor: 'white',
@@ -47,10 +47,10 @@ export default function Stage1_1() {
               QR 코드를 찍어 확인해볼까?
             </h3>
           </div>
-          <button style={{ marginBottom: '8px' }} onClick={() => navigate('/stage1_2_2')}>
+          <button style={{ marginBottom: '8px' }} onClick={() => navigate('/stage1/a')}>
             QR 코드 찍어보기
           </button>
-          <button onClick={() => navigate('/stage1_2_2')}>잠시만, 저게 뭐지 ?</button>
+          <button onClick={() => navigate('/stage1/c')}>잠시만, 저게 뭐지 ?</button>
         </div>
       </div>
     </div>
