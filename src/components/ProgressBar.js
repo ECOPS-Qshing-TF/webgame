@@ -20,7 +20,6 @@ export default function ProgressBar({
     >
       {stageLabels.map((label, index) => {
         const stageNumber = index + 1;
-        const [title, subtitle] = label.split('\n'); // 줄바꿈(\n)으로 나누기 가능
         const isActive = currentStage === stageNumber;
 
         return (
@@ -29,15 +28,10 @@ export default function ProgressBar({
             className={isActive ? 'ellips' : 'ellips-white'}
             style={{
               textAlign: 'center',
+              whiteSpace: 'pre-line',
             }}
           >
-            {title}
-            {subtitle && (
-              <>
-                <br />
-                {subtitle}
-              </>
-            )}
+            {label}
           </div>
         );
       })}
