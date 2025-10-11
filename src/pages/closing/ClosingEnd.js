@@ -2,7 +2,7 @@ import { useNavigate } from 'react-router-dom';
 import '../../style.css';
 import Pannel from '../../components/Pannel';
 import ProgressBar from '../../components/ProgressBar';
-import BG from '../../assets/stage5.png'; // 최종 엔딩 배경
+import BG from '../../assets/stage5.png'; 
 
 export default function ClosingEnd() {
   const navigate = useNavigate();
@@ -21,7 +21,6 @@ export default function ClosingEnd() {
           currentStage={4}
           stageLabels={[<h3>싱</h3>, <h3>방</h3>, <h3>큐</h3>, <h3>예</h3>]}
         />
-        {/* 'END' 버튼 클릭 시 '/credit' 경로로 이동하도록 수정합니다. */}
         <Pannel buttonText="END" onButtonClick={() => navigate('/credit')}>
           와! 도서관 탈출에 성공했어!
           <br />

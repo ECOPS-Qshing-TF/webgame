@@ -1,11 +1,9 @@
-// pages/closing/ClosingInput.js
-
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../../style.css';
-import BG from '../../assets/stage2.png'; // 코드 입력 배경
+import BG from '../../assets/stage2.png'; 
 
-// 실패 시 팝업(모달) 컴포넌트
+
 const FailModal = ({ onClose }) => (
   <div style={{
     position: 'fixed', top: 0, left: 0, width: '100vw', height: '100vh',
@@ -30,7 +28,7 @@ export default function ClosingInput() {
 
   const handleCheckCode = () => {
     if (inputCode === correctCode) {
-      navigate('/closing/end'); // 정답이면 최종 엔딩 페이지로 이동
+      navigate('/closing/end'); 
     } else {
       setShowFailModal(true);
     }
@@ -44,8 +42,8 @@ export default function ClosingInput() {
   return (
     <div className="layout" style={{ 
       backgroundImage: `url(${BG})`,
-      backgroundSize: 'cover', // 배경 이미지 채우기
-      backgroundPosition: 'center' // 배경 이미지 중앙 정렬
+      backgroundSize: 'cover',
+      backgroundPosition: 'center' 
     }}>
       {showFailModal && <FailModal onClose={closeFailModal} />}
       <div style={{

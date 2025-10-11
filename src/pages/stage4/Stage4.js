@@ -1,5 +1,3 @@
-// pages/stage4/Stage4.js
-
 import { useNavigate } from 'react-router-dom';
 import '../../style.css';
 import Pannel from '../../components/Pannel';
@@ -28,7 +26,7 @@ export default function Stage4() {
       >
         <ProgressBar
           currentStage={4}
-          // Stage 2 패턴: Stage 1, 2, 3 코드를 하드코딩
+
           stageLabels={[<h4>싱</h4>, <h4>방</h4>, <h4>큐</h4>, 'STAGE\n4']}
         />
         <Pannel buttonText="검색해보자!" onButtonClick={() => navigate('/stage4/a')}>
