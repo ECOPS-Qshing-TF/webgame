@@ -1,7 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import '../../style.css';
 import Pannel from '../../components/Pannel';
-import ProgressBar from '../../components/ProgressBar';
 import BG from '../../assets/stage5.png'; 
 
 export default function ClosingEnd() {
@@ -15,14 +14,13 @@ export default function ClosingEnd() {
     }}>
       <div style={{
         height: '100%', display: 'flex', flexDirection: 'column',
-        justifyContent: 'space-between', backgroundColor: 'rgba(0, 0, 0, 0.4)'
+        justifyContent: 'flex-end', backgroundColor: 'rgba(0, 0, 0, 0.4)'
       }}>
-        <ProgressBar
-          currentStage={4}
-          stageLabels={[<h3>싱</h3>, <h3>방</h3>, <h3>큐</h3>, <h3>예</h3>]}
-        />
-        <Pannel buttonText="END" onButtonClick={() => navigate('/credit')}>
+        <Pannel buttonText="시험기간 화이팅!" onButtonClick={() => navigate('/credit')}>
+
           와! 도서관 탈출에 성공했어!
+          <br />
+
           <br />
           다음부턴 큐싱 예방을 철저히
           <br />
