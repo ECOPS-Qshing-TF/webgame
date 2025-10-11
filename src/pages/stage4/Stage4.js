@@ -26,7 +26,6 @@ export default function Stage4() {
       >
         <ProgressBar
           currentStage={4}
-
           stageLabels={[<h4>싱</h4>, <h4>방</h4>, <h4>큐</h4>, 'STAGE\n4']}
         />
         <Pannel buttonText="검색해보자!" onButtonClick={() => navigate('/stage4/a')}>
