@@ -7,18 +7,15 @@ import Landing0 from './pages/landing/Landing0'; //랜딩페이지
 import Landing3 from './pages/landing/Landing3'; //찰칵 트랜지션
 import LandingTemplate from './pages/landing/LandingTemplate';
 
-
 import Stage1 from './pages/stage1/Stage1';
 import Stage1Template from './pages/stage1/Stage1Template';
 import Stage1Code from './pages/stage1/Stage1Code';
-
 
 import Stage2 from './pages/stage2/Stage2';
 import Stage2a from './pages/stage2/Stage2a';
 import Stage2d from './pages/stage2/Stage2d';
 import Stage2Code from './pages/stage2/Stage2Code';
 import Stage2Template from './pages/stage2/Stage2Template';
-
 
 import Stage3 from './pages/stage3/Stage3';
 import Stage3Template from './pages/stage3/Stage3Template';
@@ -50,7 +47,6 @@ function App() {
     >
       <BrowserRouter>
         <Routes>
-
           <Route path="/" element={<Landing0 />} />
           <Route path="/loadLanding" element={<Loading nextPage="/landing/1" />} />
           <Route path="/landing/:id" element={<LandingTemplate />} />
