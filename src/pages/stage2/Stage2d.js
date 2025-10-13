@@ -3,7 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import '../../style.css';
 
 import ProgressBar from '../../components/ProgressBar';
-import BG from '../../assets/stage2d.png';
+import BG from '../../assets/stage2a.png';
+import btn1 from '../../assets/qrbtn1.png';
+import btn2 from '../../assets/qrbtn2.png';
 
 export default function Stage1_code() {
   const navigate = useNavigate();
@@ -28,6 +30,27 @@ export default function Stage1_code() {
           currentStage={2}
           stageLabels={[<h4>싱</h4>, 'STAGE\n2', 'STAGE\n3', 'STAGE\n4']}
         />
+        <div
+          style={{
+            height: '100%',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'flex-end',
+          }}
+        >
+          <button
+            onClick={() => navigate('/stage2/b')}
+            style={{ backgroundColor: 'rgba(0,0,0,0)' }}
+          >
+            <img src={btn1} alt="도서관 페이지 접속" style={{ width: '80%' }} />
+          </button>
+          <button
+            onClick={() => navigate('/stage2/c')}
+            style={{ backgroundColor: 'rgba(0,0,0,0)' }}
+          >
+            <img src={btn2} alt="보안 접속" style={{ width: '80%' }} />
+          </button>
+        </div>
         <div
           style={{
             backgroundColor: 'white',
