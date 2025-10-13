@@ -12,7 +12,7 @@ export default function Landing3() {
     // 2초 후에 /landing1 페이지로 자동 이동
     const timer = setTimeout(() => {
       navigate('/landing/4');
-    }, 2000);
+    }, 1000);
 
     // 컴포넌트 언마운트 시 타이머 정리
     return () => clearTimeout(timer);
