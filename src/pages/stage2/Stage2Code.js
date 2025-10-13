@@ -30,7 +30,7 @@ export default function Stage2Code() {
           stageLabels={[<h4>싱</h4>, <h3>방</h3>, 'STAGE\n3', 'STAGE\n4']}
         />
 
-        <Pannel buttonText="코드를 획득했다 !" onButtonClick={() => navigate('/')}>
+        <Pannel buttonText="코드를 획득했다 !" onButtonClick={() => navigate('/loadStage3')}>
           공지사항에 적혀있는 URL과 스캔해서 본 URL이 일치하는
           <br />
           도서관 페이지에 접속해야지.
