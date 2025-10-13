@@ -23,7 +23,7 @@ export default function Stage1() {
           justifyContent: 'space-between',
         }}
       >
-        <ProgressBar currentStage={2} />
+        <ProgressBar currentStage={1} />
         <div
           style={{
             backgroundColor: 'white',
