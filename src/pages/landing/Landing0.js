@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import '../../style.css';
-import Landing from '../../assets/landing.png';
+import BG from '../../assets/landing.png';
 
 export default function Landing0() {
   const navigate = useNavigate();
@@ -11,8 +11,9 @@ export default function Landing0() {
         maxWidth: 'calc(100vh * 3 / 4)',
         display: 'flex',
         flexDirection: 'column',
-        backgroundImage: `url(${Landing})`,
+        backgroundImage: `url(${BG})`,
         backgroundSize: 'cover',
+        width: '100vw',
       }}
     >
       <div
@@ -43,7 +44,9 @@ export default function Landing0() {
               너비유지용문자너비유지용문자너비유지용문자너비유지용문자
             </h3>
           </div>
-          <button onClick={() => navigate('/loading')}>공대 벗에게 무슨 일이 있었던거지 ??</button>
+          <button onClick={() => navigate('/loadLanding')}>
+            공대 벗에게 무슨 일이 있었던거지 ??
+          </button>
         </div>
       </div>
     </div>

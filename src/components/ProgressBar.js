@@ -1,6 +1,9 @@
 import '../style.css';
 
-export default function ProgressBar() {
+export default function ProgressBar({
+  currentStage = 1,
+  stageLabels = ['STAGE\n1', 'STAGE\n2', 'STAGE\n3', 'STAGE\n4'],
+}) {
   return (
     <div
       style={{
@@ -15,22 +18,23 @@ export default function ProgressBar() {
         alignItems: 'center',
       }}
     >
-      <div className="ellips">
-        STAGE
-        <br />1
-      </div>
-      <div className="ellips-white">
-        STAGE
-        <br />2
-      </div>
-      <div className="ellips-white">
-        STAGE
-        <br />3
-      </div>
-      <div className="ellips-white">
-        STAGE
-        <br />4
-      </div>
+      {stageLabels.map((label, index) => {
+        const stageNumber = index + 1;
+        const isActive = currentStage === stageNumber;
+
+        return (
+          <div
+            key={index}
+            className={isActive ? 'ellips' : 'ellips-white'}
+            style={{
+              textAlign: 'center',
+              whiteSpace: 'pre-line',
+            }}
+          >
+            {label}
+          </div>
+        );
+      })}
     </div>
   );
 }
