@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-import Example from './pages/Example';
+//import Example from './pages/Example';
 import Loading from './pages/Loading';
 
 import Landing0 from './pages/landing/Landing0'; //랜딩페이지
@@ -21,16 +21,14 @@ import Stage3 from './pages/stage3/Stage3';
 import Stage3Template from './pages/stage3/Stage3Template';
 import Stage3Code from './pages/stage3/Stage3Code';
 
-
 import Stage4 from './pages/stage4/Stage4';
 import Stage4Template from './pages/stage4/Stage4Template';
 import Stage4Code from './pages/stage4/Stage4Code';
 
-
 import Closing from './pages/closing/Closing';
 import ClosingInput from './pages/closing/ClosingInput';
 import ClosingEnd from './pages/closing/ClosingEnd';
-import CreditPage from './pages/closing/CreditPage'; 
+import CreditPage from './pages/closing/CreditPage';
 
 import './App.css';
 
@@ -63,12 +61,12 @@ function App() {
           <Route path="/stage2d" element={<Stage2d />} />
           <Route path="/stage2Code" element={<Stage2Code />} />
           <Route path="/stage2/:id" element={<Stage2Template />} />
-          
+
           <Route path="/loadStage3" element={<Loading nextPage="/stage3" />} />
           <Route path="/stage3" element={<Stage3 />} />
           <Route path="/stage3/c" element={<Stage3Code />} />
           <Route path="/stage3/:id" element={<Stage3Template />} />
-          
+
           <Route path="/stage4" element={<Stage4 />} />
           <Route path="/loadStage4" element={<Loading nextPage="/stage4" />} />
           <Route path="/stage4/:id" element={<Stage4Template />} />
@@ -77,9 +75,8 @@ function App() {
           <Route path="/closing" element={<Closing />} />
           <Route path="/closing/input" element={<ClosingInput />} />
           <Route path="/closing/end" element={<ClosingEnd />} />
-          
-          <Route path="/credit" element={<CreditPage />} />
 
+          <Route path="/credit" element={<CreditPage />} />
         </Routes>
       </BrowserRouter>
     </div>

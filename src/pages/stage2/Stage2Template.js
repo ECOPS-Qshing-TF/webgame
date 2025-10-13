@@ -1,4 +1,4 @@
-import { useNavigate, useParams, useLocation } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import '../../style.css';
 import Pannel from '../../components/Pannel';
 import ProgressBar from '../../components/ProgressBar';
@@ -7,7 +7,6 @@ import stage2Data from './stage2Data';
 export default function Stage2Template() {
   const navigate = useNavigate();
   const { id } = useParams();
-  const { state } = useLocation();
 
   const data = stage2Data[id];
 
