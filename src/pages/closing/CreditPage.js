@@ -4,7 +4,8 @@ import '../../style.css';
 
 export default function CreditPage() {
   const handleFeedbackButtonClick = () => {
-    const surveyLink = 'https://cyber.ewha.ac.kr/'; //여기 구글폼 넣기 예시로 사캠 넣어둠
+    const surveyLink =
+      'https://docs.google.com/forms/d/e/1FAIpQLSeqcaDiblO-bHsjrxN_SDozOr-kpQGrRvv37wiCQ4B5RCEpyA/viewform?usp=header'; //여기 구글폼 넣기 예시로 사캠 넣어둠
     window.open(surveyLink, '_blank');
   };
 
