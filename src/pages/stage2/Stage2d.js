@@ -38,10 +38,7 @@ export default function Stage1_code() {
             justifyContent: 'flex-end',
           }}
         >
-          <button
-            onClick={() => navigate('/stage2/b')}
-            style={{ backgroundColor: 'rgba(0,0,0,0)' }}
-          >
+          <button onClick={() => navigate('/stage2d')} style={{ backgroundColor: 'rgba(0,0,0,0)' }}>
             <img src={btn1} alt="도서관 페이지 접속" style={{ width: '80%' }} />
           </button>
           <button
