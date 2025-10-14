@@ -34,10 +34,8 @@ $ npm start
 
 <br/>
 
-<br/>
-
 ## 2.3 Cooperation
--GitHub
--Figma
+- Figma
+- Github
 
 <br/>
