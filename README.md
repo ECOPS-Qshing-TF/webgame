@@ -26,12 +26,8 @@ $ npm start
 - CSS
 - JavaScript 
 
-<br/>
-
 ## 2.2 Frotend
 - React
-
-<br/>
 
 ## 2.3 Cooperation
 - Figma
@@ -47,6 +43,14 @@ $ npm start
 주소: https://webgame-brown.vercel.app/
 
 Edge Requests (12h): 560 `2025.10.14 17:30 기준`
+
+## 3.1 Promotion (홍보)
+- 게임의 테마와 톤앤매너를 시각적으로 전달하기 위한 포스터
+- 큐싱이라는 키워드를 재치있게 녹여내고자 함
+- QR 코드를 통해 사용자가 웹게임으로 진입할 수 있음
+  
+  <img width="595" height="842" alt="A4 - 1" src="https://github.com/user-attachments/assets/fa45081a-3d6b-4005-bf96-a090dcc4feee" />
+  <img width="420" height="297" alt="A6 - 1" src="https://github.com/user-attachments/assets/5f8ebbe6-7b83-413d-ad42-91e0ffd1a77e" />
 
 ## 3.1. User Reactions (사용자 반응 / 후기)
 
