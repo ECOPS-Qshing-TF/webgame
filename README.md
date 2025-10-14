@@ -30,7 +30,7 @@ $ npm start
 <br/>
 
 ## 2.2 Frotend
--React
+- React
 
 <br/>
 
@@ -39,3 +39,16 @@ $ npm start
 - Github
 
 <br/>
+
+# 3. Deployment Result (배포 결과)
+
+배포 일자: 2025.10.14 ~ <br/>
+배포 플랫폼: Vercel <br/>
+
+주소: https://webgame-brown.vercel.app/
+
+Edge Requests (12h): 560 `2025.10.14 17:30 기준`
+
+## 3.1. User Reactions (사용자 반응 / 후기)
+
+""
