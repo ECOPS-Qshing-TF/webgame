@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 
 //import Example from './pages/Example';
 import Loading from './pages/Loading';
@@ -44,6 +45,7 @@ function App() {
       }}
     >
       <BrowserRouter>
+        <Analytics />
         <Routes>
           <Route path="/" element={<Landing0 />} />
           <Route path="/loadLanding" element={<Loading nextPage="/landing/1" />} />
