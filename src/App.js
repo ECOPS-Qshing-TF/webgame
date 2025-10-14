@@ -53,13 +53,13 @@ function App() {
           <Route path="/stage1" element={<Stage1 />} />
           <Route path="/loadStage1" element={<Loading nextPage="/stage1" />} />
           <Route path="/stage1/:id" element={<Stage1Template />} />
-          <Route path="/sing" element={<Stage1Code />} />
+          <Route path="/stage1Code" element={<Stage1Code />} />
 
           <Route path="/stage2" element={<Stage2 />} />
           <Route path="/loadStage2" element={<Loading nextPage="/stage2" />} />
           <Route path="/stage2a" element={<Stage2a />} />
           <Route path="/stage2d" element={<Stage2d />} />
-          <Route path="/bang" element={<Stage2Code />} />
+          <Route path="/stage2Code" element={<Stage2Code />} />
           <Route path="/stage2/:id" element={<Stage2Template />} />
 
           <Route path="/loadStage3" element={<Loading nextPage="/stage3" />} />
@@ -70,7 +70,7 @@ function App() {
           <Route path="/stage4" element={<Stage4 />} />
           <Route path="/loadStage4" element={<Loading nextPage="/stage4" />} />
           <Route path="/stage4/:id" element={<Stage4Template />} />
-          <Route path="/yeah" element={<Stage4Code />} />
+          <Route path="/Stage4/code" element={<Stage4Code />} />
           <Route path="/loadClosing" element={<Loading nextPage="/closing" />} />
           <Route path="/closing" element={<Closing />} />
           <Route path="/closing/input" element={<ClosingInput />} />
