@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import '../../style.css';
 import BG from '../../assets/landing.png';
 
@@ -16,6 +17,7 @@ export default function Landing0() {
         width: '100vw',
       }}
     >
+      <Analytics />
       <div
         style={{
           height: '100%',
