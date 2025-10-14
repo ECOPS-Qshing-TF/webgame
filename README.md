@@ -19,7 +19,6 @@ $ npm start
 - 프로젝트 설명: 이화여자대학교 인재개발원소속 정보보안동아리 ECOPS KUCIS 캠페인 TF 활동
 
 <br/>
-<br/>
 
 # 2. Technology Stack (기술 스택)
 ## 2.1 Language
